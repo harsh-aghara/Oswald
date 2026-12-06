@@ -1,0 +1,48 @@
+{"reserve": 7818, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["list_files", "read_file_range", "read_file_range"], "usage": [1730, 91]}
+{"reserve": 8893, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["read_file_range", "read_file_range"], "usage": [1914, 285]}
+{"reserve": 9691, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "tool", "assistant", "tool", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["list_files"], "usage": [2063, 192]}
+{"reserve": 7287, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "tool", "assistant", "tool", "tool", "assistant", "tool", "user"], "tools": [], "output_limit": 1536}
+{"finish": "stop", "text_length": 1919, "calls": [], "usage": [1087, 670]}
+{"reserve": 9360, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "edit_file", "delete_file", "run_static_check", "check_declared_imports"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["read_file_range"], "usage": [2130, 290]}
+{"reserve": 9708, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "edit_file", "delete_file", "run_static_check", "check_declared_imports"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["edit_file"], "usage": [2190, 82]}
+{"reserve": 10095, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "assistant", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "edit_file", "delete_file", "run_static_check", "check_declared_imports"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["read_file_range", "run_static_check"], "usage": [2264, 216]}
+{"reserve": 10830, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "assistant", "tool", "assistant", "tool", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "edit_file", "delete_file", "run_static_check", "check_declared_imports"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["run_static_check", "run_static_check"], "usage": [2382, 166]}
+{"reserve": 11942, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "assistant", "tool", "assistant", "tool", "tool", "assistant", "tool", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "edit_file", "delete_file", "run_static_check", "check_declared_imports"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["run_static_check"], "usage": [2577, 106]}
+{"reserve": 8427, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "assistant", "tool", "assistant", "tool", "tool", "assistant", "tool", "tool", "assistant", "tool", "user"], "tools": [], "output_limit": 1536}
+{"finish": "stop", "text_length": 1025, "calls": [], "usage": [1332, 444]}
+{"reserve": 11665, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages", "run_http_probe", "write_test_file", "run_diagnostic_command", "run_test_command"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["list_files", "read_file_range"], "usage": [3005, 62]}
+{"reserve": 12290, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages", "run_http_probe", "write_test_file", "run_diagnostic_command", "run_test_command"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["read_file_range"], "usage": [3100, 54]}
+{"reserve": 12794, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "assistant", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages", "run_http_probe", "write_test_file", "run_diagnostic_command", "run_test_command"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 121, "calls": ["write_test_file"], "usage": [3203, 174]}
+{"reserve": 13556, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "assistant", "tool", "assistant", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages", "run_http_probe", "write_test_file", "run_diagnostic_command", "run_test_command"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["run_test_command"], "usage": [3352, 56]}
+{"reserve": 14054, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "assistant", "tool", "assistant", "tool", "assistant", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages", "run_http_probe", "write_test_file", "run_diagnostic_command", "run_test_command"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["run_diagnostic_command"], "usage": [3439, 43]}
+{"reserve": 14351, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "assistant", "tool", "assistant", "tool", "assistant", "tool", "assistant", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "list_installed_packages", "run_http_probe", "write_test_file", "run_diagnostic_command", "run_test_command"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["run_test_command"], "usage": [3499, 55]}
+{"reserve": 8423, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "assistant", "tool", "assistant", "tool", "assistant", "tool", "assistant", "tool", "assistant", "tool", "user"], "tools": [], "output_limit": 1536}
+{"finish": "stop", "text_length": 1093, "calls": [], "usage": [1374, 491]}
+{"reserve": 12096, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 65, "calls": ["read_file_range", "read_file_range", "read_file_range"], "usage": [3033, 740]}
+{"reserve": 13419, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol"], "output_limit": 1536}
+{"finish": "stop", "text_length": 1598, "calls": [], "usage": [3290, 575]}
+{"reserve": 5036, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "user"], "tools": [], "output_limit": 1536}
+{"finish": "stop", "text_length": 1368, "calls": [], "usage": [709, 986]}
+{"reserve": 5119, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "user"], "tools": [], "output_limit": 1536}
+{"finish": "stop", "text_length": 1343, "calls": [], "usage": [727, 1382]}
+{"reserve": 9181, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "edit_file", "delete_file", "run_static_check", "check_declared_imports"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["read_file_range", "read_file_range"], "usage": [2072, 94]}
+{"reserve": 9979, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool"], "tools": ["read_file_range", "search_code", "get_file_summary", "list_files", "read_symbol", "edit_file", "delete_file", "run_static_check", "check_declared_imports"], "output_limit": 1536}
+{"finish": "tool_calls", "text_length": 0, "calls": ["edit_file"], "usage": [2221, 104]}
+{"reserve": 6198, "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "messages": ["system", "user", "assistant", "tool", "tool", "assistant", "tool", "user"], "tools": [], "output_limit": 1536}
+{"finish": "stop", "text_length": 792, "calls": [], "usage": [927, 333]}

@@ -1,0 +1,21 @@
+diff --git a/test_exact.py b/test_exact.py
+new file mode 100644
+index 0000000..ab8440f
+--- /dev/null
++++ b/test_exact.py
+@@ -0,0 +1,7 @@
++import unittest
++from value import value
++
++
++class TestExactValue(unittest.TestCase):
++    def test_exact(self):
++        self.assertEqual(value(), 2)
+diff --git a/value.py b/value.py
+index 041b5f7..be082e7 100644
+--- a/value.py
++++ b/value.py
+@@ -1,2 +1,2 @@
+ def value():
+-    return 1
++    return 2

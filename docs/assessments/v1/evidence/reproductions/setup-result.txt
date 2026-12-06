@@ -1,0 +1,4 @@
+F05 - isolated Python setup helper
+DependencySpec(ecosystem="python", package="fixture-only"). Fake runtime returned exit 1 and stderr "fixture prerequisite unavailable" for every exec_command.
+Observed exit statuses: [1, 1, 1, 1]
+Helper returned normally. No model or package installation used.

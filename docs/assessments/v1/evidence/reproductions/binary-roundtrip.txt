@@ -1,0 +1,3 @@
+Changed paths: ['fixture.bin']
+Marker: Binary files /dev/null and b/fixture.bin differ
+Fresh base git apply --check exit: 1
